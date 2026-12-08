@@ -1,7 +1,7 @@
 # Experiment 5: Subqueries and Views
-## NAME :  KEERTHANA A
+## NAME : NARESH KUMAR R
 ## DATE : 06-11-2026
-REG NO : 212224220046
+REG NO : 212224040213
 
 ## AIM
 To study and implement subqueries and views.
